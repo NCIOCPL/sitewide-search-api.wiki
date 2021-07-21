@@ -427,3 +427,34 @@ Spanish
     }
   }}
 `
+
+
+## Autosuggest Queries
+
+English:
+
+` {
+    "query":
+        {
+        "bool" : {
+            "filter": {"term": {"language": "en"}},
+            "must" : {
+            "match": {
+                "term": "{{searchstring}}"
+            }}
+            }
+            }}`
+
+Spanish:
+
+` {
+        "query":
+        {
+        "bool" : {
+            "filter": {"term": {"language": "es"}},
+            "must" : {
+            "match": {
+                "term": "{{searchstring}}"
+            }}
+            }
+            }}`
