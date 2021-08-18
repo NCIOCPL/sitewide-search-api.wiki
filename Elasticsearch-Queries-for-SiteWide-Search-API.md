@@ -443,7 +443,10 @@ English:
                 "term": "{{searchstring}}"
             }}
             }
-            }}`
+            },
+            "sort":{"weight":"desc"}
+        , "_source": ["term"]
+        , "size":  "{{my_size}}"}`
 
 Spanish:
 
@@ -457,4 +460,7 @@ Spanish:
                 "term": "{{searchstring}}"
             }}
             }
-            }}`
+            },
+            "sort":{"weight":"desc"}
+        , "_source": ["term"]
+        , "size":  "{{my_size}}" }`
