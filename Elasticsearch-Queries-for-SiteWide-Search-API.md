@@ -160,7 +160,11 @@ English:
         },
         "negative_boost": 0.5
       }
-    }}`
+    },
+"_source":  "{{#toJson}}my_fields{{/toJson}}"
+, "size":  "{{my_size}}"
+,"from": "{{my_from}}"
+, "sort":["_score", "url"]}`
 
 Spanish:
 
@@ -244,7 +248,11 @@ Spanish:
           }
         ]
       }
-    }
+    },
+"_source":  "{{#toJson}}my_fields{{/toJson}}"
+, "size":  "{{my_size}}"
+,"from": "{{my_from}}"
+, "sort":["_score", "url"]
   }
 `
 
@@ -345,7 +353,11 @@ English:
           }
         }
       ]
-    }}}`
+    }},
+"_source":  "{{#toJson}}my_fields{{/toJson}}"
+, "size":  "{{my_size}}"
+,"from": "{{my_from}}"
+, "sort":["_score", "url"]}`
  
 Spanish
 
@@ -425,7 +437,11 @@ Spanish
         }
       ]
     }
-  }}
+  },
+"_source":  "{{#toJson}}my_fields{{/toJson}}"
+, "size":  "{{my_size}}"
+,"from": "{{my_from}}"
+, "sort":["_score", "url"]}
 `
 
 
