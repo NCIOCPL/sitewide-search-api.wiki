@@ -7,7 +7,7 @@
 English:
 
 
-` 
+```json 
 {
     "query": {
       "boosting": {
@@ -164,12 +164,13 @@ English:
 "_source":  "{{#toJson}}my_fields{{/toJson}}"
 , "size":  "{{my_size}}"
 ,"from": "{{my_from}}"
-, "sort":["_score", "url"]}`
+, "sort":["_score", "url"]}
+```
 
 Spanish:
 
 
-`
+```json
  {
  "query": {
       "bool": {
@@ -254,13 +255,14 @@ Spanish:
 ,"from": "{{my_from}}"
 , "sort":["_score", "url"]
   }
-`
+```
 
 DOC Search Queries:
 
 English:
-`
-        {     "query": {
+
+```json
+{     "query": {
     "bool": {
    "filter":
         {"bool": {
@@ -357,11 +359,13 @@ English:
 "_source":  "{{#toJson}}my_fields{{/toJson}}"
 , "size":  "{{my_size}}"
 ,"from": "{{my_from}}"
-, "sort":["_score", "url"]}`
+, "sort":["_score", "url"]}
+```
  
 Spanish
 
-`{     "query": {
+```json
+{     "query": {
     "bool": {
         "filter": {"term":{"metatag.content-language": "es"}},
   "must": [
@@ -442,14 +446,15 @@ Spanish
 , "size":  "{{my_size}}"
 ,"from": "{{my_from}}"
 , "sort":["_score", "url"]}
-`
+```
 
 
 ## Autosuggest Queries
 
 English:
 
-` {
+```json
+{
     "query":
         {
         "bool" : {
@@ -462,11 +467,13 @@ English:
             },
             "sort":{"weight":"desc"}
         , "_source": ["term"]
-        , "size":  "{{my_size}}"}`
+        , "size":  "{{my_size}}"}
+```
 
 Spanish:
 
-` {
+```json
+{
         "query":
         {
         "bool" : {
@@ -479,4 +486,5 @@ Spanish:
             },
             "sort":{"weight":"desc"}
         , "_source": ["term"]
-        , "size":  "{{my_size}}" }`
+        , "size":  "{{my_size}}" }
+```
