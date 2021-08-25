@@ -4,7 +4,7 @@
 
 ### CancerGov Search Queries
 
-English:
+English: [search_cgov_en.mustache](https://github.com/NCIOCPL/elasticsearch_config/blob/master/elastic/etc/scripts/cgov/search_cgov_en.mustache)
 
 
 ```json 
@@ -167,7 +167,7 @@ English:
 , "sort":["_score", "url"]}
 ```
 
-Spanish:
+Spanish: [search_cgov_es.mustache](https://github.com/NCIOCPL/elasticsearch_config/blob/master/elastic/etc/scripts/cgov/search_cgov_es.mustache)
 
 
 ```json
@@ -259,7 +259,7 @@ Spanish:
 
 DOC Search Queries:
 
-English:
+English: [search_doc_en.mustache](https://github.com/NCIOCPL/elasticsearch_config/blob/master/elastic/etc/scripts/cgov/search_doc_en.mustache)
 
 ```json
 {     "query": {
@@ -362,7 +362,7 @@ English:
 , "sort":["_score", "url"]}
 ```
  
-Spanish
+Spanish: [search_doc_es.mustache](https://github.com/NCIOCPL/elasticsearch_config/blob/master/elastic/etc/scripts/cgov/search_doc_es.mustache)
 
 ```json
 {     "query": {
