@@ -451,7 +451,7 @@ Spanish: [search_doc_es.mustache](https://github.com/NCIOCPL/elasticsearch_confi
 
 ## Autosuggest Queries
 
-English:
+English: [suggest_cgov_en.mustache](https://github.com/NCIOCPL/elasticsearch_config/blob/master/elastic/etc/scripts/autosg/suggest_cgov_en.mustache)
 
 ```json
 {
@@ -470,7 +470,7 @@ English:
         , "size":  "{{my_size}}"}
 ```
 
-Spanish:
+Spanish: [suggest_cgov_es.mustache](https://github.com/NCIOCPL/elasticsearch_config/blob/master/elastic/etc/scripts/autosg/suggest_cgov_es.mustache)
 
 ```json
 {
