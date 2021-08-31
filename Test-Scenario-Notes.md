@@ -17,4 +17,4 @@
    - Return of results limited to the specific singe site selected.
    - **(Future)** Results limited to the multiple sites selected.
 
-- Site filter inputs (([Issue #68](https://github.com/NCIOCPL/sitewide-search-api/issues/69) & (([Issue #70](https://github.com/NCIOCPL/sitewide-search-api/issues/70)))
+- Site filter inputs (Issues [#68](https://github.com/NCIOCPL/sitewide-search-api/issues/69) & [#70](https://github.com/NCIOCPL/sitewide-search-api/issues/70)))
