@@ -44,8 +44,7 @@ Top_Lines (first paragraph - x first lines)
  	
 Ranking: Display within the first 10 results for most frequently searched things (e.g., breast cancer):
 Summary Content (PDQs)
-CTHPs
- 	 
+CTHPs	 
  	Ranking: Give less weight to/push down Press Releases greater than or equal to 2 years old	 	 
  	Phrases are ranked higher in scoring and are displayed first. Putting double quotations around the phrase ("breast cancer" will return only phrase results (not single word "breast" or "cancer"))	 	 
  	The system shall search the body field and body slot for content.  (The system shall not treat language, banner, footer, left nav, main nav as content for search purposes.) 	 	 
