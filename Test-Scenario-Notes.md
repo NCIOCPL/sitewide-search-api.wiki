@@ -1,5 +1,9 @@
 ## Concerns for testing
 
+Search Requirements - Scoring and Boosting
+https://collaborate.nci.nih.gov/display/OCECTBWIKI/Search+Requirements+-+Scoring+and+Boosting
+
+
 - Weighting ([Issue #62](https://github.com/NCIOCPL/sitewide-search-api/issues/62))
   - Certain page types expected to be in the top 10
 
