@@ -1,7 +1,7 @@
-## Concerns for testing
 
-Search Requirements - Scoring and Boosting
-https://collaborate.nci.nih.gov/display/OCECTBWIKI/Search+Requirements+-+Scoring+and+Boosting
+## Search Requirements - Scoring and Boosting
+
+Originally from: [Search Requirement - Scoring and Boosting in Colloaborate](https://collaborate.nci.nih.gov/display/OCECTBWIKI/Search+Requirements+-+Scoring+and+Boosting)
 
 1	
 The system shall return search results based upon ranking rules
@@ -63,6 +63,7 @@ CTHPs
  	Search will match without regards to accents on letters (Spanish)	 	 
 
 
+## Concerns for testing
 
 
 - Weighting ([Issue #62](https://github.com/NCIOCPL/sitewide-search-api/issues/62))
