@@ -1,7 +1,9 @@
 
 ## Search Requirements - Scoring and Boosting
 
-Originally from: [Search Requirement - Scoring and Boosting in Colloaborate](https://collaborate.nci.nih.gov/display/OCECTBWIKI/Search+Requirements+-+Scoring+and+Boosting)
+Originally from: [Search Requirement - Scoring and Boosting](https://collaborate.nci.nih.gov/display/OCECTBWIKI/Search+Requirements+-+Scoring+and+Boosting) in Collaborate
+
+### CGov Rules
 
 1	
 The system shall return search results based upon ranking rules
