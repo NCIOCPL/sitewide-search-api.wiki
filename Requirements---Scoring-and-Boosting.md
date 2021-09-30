@@ -1,4 +1,4 @@
-# CancerGov rules
+# CancerGov "Collection"
 
 1. The system shall return search results based upon ranking rules
    1. The system shall rank WCMS sites higher than non-WCMS sites.
@@ -40,3 +40,7 @@
             The system shall support searching theasaurus words (not currently in use)
 
             Search will match without regards to accents on letters (Spanish)
+
+# DOC "Collection"
+
+    (coming soon)
