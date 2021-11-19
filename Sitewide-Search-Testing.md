@@ -39,14 +39,14 @@
 | doc | english | cancer.gov/rare-brain-spine-tumor | anaplastic astrocytoma |
 | doc | english | cancer.gov/rare-brain-spine-tumor | schwannoma |
 | doc | english | cancer.gov/rare-brain-spine-tumor | neuroblastoma |
-| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | glioblastoma |
-| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | glioblastoma multiforme |
-| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | astrocitoma |
-| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | meningioma |
-| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | glioma |
-| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | meduloblastoma |
-| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | oligodendroglioma |
-| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | cáncer |
-| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | ependimoma |
-| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | tumor |
-| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | neuroblastoma |
+| doc | spanish | cancer.gov/rare-brain-spine-tumor/espanol | glioblastoma |
+| doc | spanish | cancer.gov/rare-brain-spine-tumor/espanol | glioblastoma multiforme |
+| doc | spanish | cancer.gov/rare-brain-spine-tumor/espanol | astrocitoma |
+| doc | spanish | cancer.gov/rare-brain-spine-tumor/espanol | meningioma |
+| doc | spanish | cancer.gov/rare-brain-spine-tumor/espanol | glioma |
+| doc | spanish | cancer.gov/rare-brain-spine-tumor/espanol | meduloblastoma |
+| doc | spanish | cancer.gov/rare-brain-spine-tumor/espanol | oligodendroglioma |
+| doc | spanish | cancer.gov/rare-brain-spine-tumor/espanol | cáncer |
+| doc | spanish | cancer.gov/rare-brain-spine-tumor/espanol | ependimoma |
+| doc | spanish | cancer.gov/rare-brain-spine-tumor/espanol | tumor |
+| doc | spanish | cancer.gov/rare-brain-spine-tumor/espanol | neuroblastoma |
