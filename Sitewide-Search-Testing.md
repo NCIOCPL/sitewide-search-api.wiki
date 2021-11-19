@@ -14,5 +14,11 @@
 | doc | english | dceg.cancer.gov | cancer |
 | doc | english | dceg.cancer.gov | intranet |
 | doc | english | dceg.cancer.gov | breast cancer |
-| doc | english | dceg.cancer.gov | cancer |
-| doc | english | dceg.cancer.gov | cancer |
+| doc | english | dceg.cancer.gov | chanock |
+| doc | english | dceg.cancer.gov | connect |
+| doc | english | dceg.cancer.gov | jonas |
+| doc | english | dceg.cancer.gov | melanoma |
+| doc | english | dceg.cancer.gov | covid |
+| doc | english | dceg.cancer.gov | Chernobyl |
+| doc | english | dceg.cancer.gov | physical activity |
+| doc | english | dceg.cancer.gov | confluence|
