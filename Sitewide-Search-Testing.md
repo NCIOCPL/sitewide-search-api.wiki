@@ -22,3 +22,31 @@
 | doc | english | dceg.cancer.gov | Chernobyl |
 | doc | english | dceg.cancer.gov | physical activity |
 | doc | english | dceg.cancer.gov | confluence|
+| doc | english | dceg.cancer.gov | shiels |
+| doc | english | dceg.cancer.gov | sarah jackson |
+| doc | english | dceg.cancer.gov | landi |
+| doc | english | dceg.cancer.gov | trinity |
+| doc | english | cancer.gov/rare-brain-spine-tumor | glioblastoma |
+| doc | english | cancer.gov/rare-brain-spine-tumor | glioblastoma multiforme |
+| doc | english | cancer.gov/rare-brain-spine-tumor | astrocytoma |
+| doc | english | cancer.gov/rare-brain-spine-tumor | meningioma |
+| doc | english | cancer.gov/rare-brain-spine-tumor | glioma |
+| doc | english | cancer.gov/rare-brain-spine-tumor | medulloblastoma |
+| doc | english | cancer.gov/rare-brain-spine-tumor | oligodendroglioma |
+| doc | english | cancer.gov/rare-brain-spine-tumor | cancer |
+| doc | english | cancer.gov/rare-brain-spine-tumor | ependymoma |
+| doc | english | cancer.gov/rare-brain-spine-tumor | tumor |
+| doc | english | cancer.gov/rare-brain-spine-tumor | anaplastic astrocytoma |
+| doc | english | cancer.gov/rare-brain-spine-tumor | schwannoma |
+| doc | english | cancer.gov/rare-brain-spine-tumor | neuroblastoma |
+| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | glioblastoma |
+| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | glioblastoma multiforme |
+| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | astrocitoma |
+| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | meningioma |
+| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | glioma |
+| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | meduloblastoma |
+| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | oligodendroglioma |
+| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | cáncer |
+| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | ependimoma |
+| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | tumor |
+| doc | english | cancer.gov/rare-brain-spine-tumor/espanol | neuroblastoma |
