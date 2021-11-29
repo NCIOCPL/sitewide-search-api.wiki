@@ -1,3 +1,4 @@
-Testing out sidebar
+## Navigation
 
-* [Link to page](https://github.com/NCIOCPL/sitewide-search-api/wiki/Sitewide-Search-Test-Terms)
+* [Sitewide Search Testing](Sitewide-Search-Testing) 
+** [Test Terms](https://github.com/NCIOCPL/sitewide-search-api/wiki/Sitewide-Search-Test-Terms)
