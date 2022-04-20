@@ -4,24 +4,8 @@
 {
     "query": {
         "bool": {
-            "filter": [
-                {
-                    "term": {
-                        "language": {
-                            "value": "en"
-                        }
-                    }
-                }
-            ],
-            "must": [
-                {
-                    "match": {
-                        "term": {
-                            "query": "tumor"
-                        }
-                    }
-                }
-            ]
+            "filter": [ { "term": { "language": { "value": "<LANG_CODE>" } } } ],
+            "must": [ { "match": { "term": { "query": "<TERM>" } } } ]
         }
     },
     "size": 25,
@@ -29,6 +13,10 @@
     "_source": { "includes": [ "term" ] }
 }
 ```
+
+- `<LANG_CODE>` is the two-character language code ("en" or "es").
+- `<TERM>` is the term being searched for.
+
 
 # Search 
 
