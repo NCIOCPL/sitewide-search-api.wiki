@@ -28,6 +28,8 @@ The search query has four different bodies, depending on the language and collec
 
 ## CGOV collection, English
 
+Implemented in [ESCGovEnglishSitewideSearchQueryBuilder](https://github.com/NCIOCPL/sitewide-search-api/blob/develop/src/NCI.OCPL.Api.SiteWideSearch/Services/ESSearch/ESCGovEnglishSitewideSearchQueryBuilder.cs)
+
 ```json
 {
     "boosting": {
@@ -103,6 +105,8 @@ The search query has four different bodies, depending on the language and collec
 ```
 
 ## CGOV collection, Spanish
+
+Implemented in [ESCGovSpanishSitewideSearchQueryBuilder](https://github.com/NCIOCPL/sitewide-search-api/blob/develop/src/NCI.OCPL.Api.SiteWideSearch/Services/ESSearch/ESCGovSpanishSitewideSearchQueryBuilder.cs)
 
 ```json
 {
