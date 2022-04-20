@@ -23,9 +23,10 @@
 
 The search query has four different bodies, depending on the language and collection (`cgov` vs. `doc`).
 
-- `<TERM>` is the term being searched for.
+- `<TERM>` is the term to searched for.
+- `<SITE>` is the site to which results should limited.
 
-## CGOV and English
+## CGOV collection, English
 
 ```json
 {
@@ -101,7 +102,7 @@ The search query has four different bodies, depending on the language and collec
 }
 ```
 
-## CGOV and Spanish
+## CGOV collection, Spanish
 
 ```json
 {
