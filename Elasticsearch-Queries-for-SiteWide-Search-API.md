@@ -148,6 +148,8 @@ Implemented in [ESCGovSpanishSitewideSearchQueryBuilder](https://github.com/NCIO
 
 ## DOC collection, English
 
+Implemented in [ESDocEnglishSitewideSearchQueryBuilder](https://github.com/NCIOCPL/sitewide-search-api/blob/develop/src/NCI.OCPL.Api.SiteWideSearch/Services/ESSearch/ESDocEnglishSitewideSearchQueryBuilder.cs)
+
 ```json
 {
     "bool": {
@@ -203,6 +205,8 @@ Implemented in [ESCGovSpanishSitewideSearchQueryBuilder](https://github.com/NCIO
 ```
 
 ## DOC collection, Spanish
+
+Implemented in [ESDocSpanishSitewideSearchQueryBuilder](https://github.com/NCIOCPL/sitewide-search-api/blob/develop/src/NCI.OCPL.Api.SiteWideSearch/Services/ESSearch/ESDocSpanishSitewideSearchQueryBuilder.cs)
 
 ```json
 {
