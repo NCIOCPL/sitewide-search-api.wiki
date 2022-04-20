@@ -101,3 +101,42 @@ The search query has four different bodies, depending on the language and collec
 }
 ```
 
+## CGOV and Spanish
+
+```json
+{
+    "bool": {
+        "must": [
+            { "term": { "metatag.content-language": { "value": "es" } } },
+            {
+                "bool": {
+                    "should": [
+                        { "match": { "content.es": { "operator": "and", "query": "<TERM>", "boost": 1.0 } } },
+                        { "match": { "searchtitle.es": { "query": "<TERM>", "boost": 1.0 } } },
+                        { "match": { "searchurl.es": { "query": "<TERM>", "boost": 1.0 } } },
+                        {
+                            "bool": {
+                                "should": [
+                                    { "match": { "metatag.description.es": { "query": "<TERM>", "boost": 0.01 } } }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ],
+        "should": [
+            { "term": { "type": { "value": "text/html", "boost": 1.0 } } },
+            { "match": { "metatag.dcterms.type": { "query": "pdqcancerinfosummary", "boost": 1.2 } } },
+            { "match": { "metatag.dcterms.type": { "query": "cgovcancertypehome", "boost": 1.2 } } },
+            {
+                "bool": {
+                    "should": [
+                        { "term": { "host": { "value": "www.cancer.gov", "boost": 1.0 } } }
+                    ]
+                }
+            }
+        ]
+    }
+}
+```
