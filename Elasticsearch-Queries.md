@@ -197,3 +197,45 @@ The search query has four different bodies, depending on the language and collec
     }
 }
 ```
+
+## DOC collection, Spanish
+
+```json
+{
+    "bool": {
+        "filter": [
+            { "term": { "metatag.content-language": { "value": "es" } } }
+        ],
+        "must": [
+            {
+                "bool": {
+                    "must": [
+                        { "exists": { "field": "searchtitle" } },
+                        { "prefix": { "searchurl.raw": { "value": "<SITE>" } } }
+                    ]
+                }
+            },
+            {
+                "bool": {
+                    "should": [
+                        { "match": { "content.es": { "operator": "and", "query": "<TERM>", "boost": 1.0 } } },
+                        { "match": { "searchtitle.es": { "query": "<TERM>", "boost": 1.0 } } },
+                        { "match": { "searchurl.es": { "query": "<TERM>", "boost": 1.0 } } },
+                        { "match_phrase": { "content.es": { "query": "<TERM>", "boost": 1.0 } } },
+                        {
+                            "bool": {
+                                "should": [
+                                    { "match": { "metatag.description.es": { "query": "<TERM>", "boost": 0.01 } } }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ],
+        "should": [
+            { "term": { "type": { "value": "text/html", "boost": 1.0 } } }
+        ]
+    }
+}
+```
