@@ -141,3 +141,59 @@ The search query has four different bodies, depending on the language and collec
     }
 }
 ```
+
+## DOC collection, English
+
+```json
+{
+    "bool": {
+        "filter": [
+            {
+                "bool": {
+                    "should": [
+                        { "term": {"metatag.content-language": { "value": "en" } } },
+                        { "bool": {
+                                "must_not": [
+                                    { "exists": { "field": "metatag.content-language" } }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ],
+        "must": [
+            {
+                "bool": {
+                    "must": [
+                        { "exists": { "field": "searchtitle" } },
+                        { "prefix": { "searchurl.raw": { "value": "<SITE>" } } }
+                    ]
+                }
+            },
+            {
+                "bool": {
+                    "should": [
+                        { "match": { "content": { "operator": "and", "query": "<TERM>", "boost": 2.0 } } },
+                        { "match": { "searchtitle": { "query": "<TERM>", "boost": 2.0 } } },
+                        { "match": { "searchurl": { "query": "<TERM>", "boost": 3.0 } } },
+                        { "match_phrase": { "content": { "query": "<TERM>", "boost": 3.0 } } },
+                        {
+                            "bool": {
+                                "should": [
+                                    { "match": { "metatag.description": { "query": "<TERM>", "boost": 0.01 } } }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ],
+        "should": [
+            {
+                "term": { "type": { "value": "text/html", "boost": 2.0 } }
+            }
+        ]
+    }
+}
+```
