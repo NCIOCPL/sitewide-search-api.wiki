@@ -114,3 +114,100 @@
 }
 ```
 
+# English DOC site search
+
+```
+{
+    "bool": {
+        "filter": [
+            {
+                "bool": {
+                    "should": [
+                        { "term": {"metatag.content-language": { "value": "en" } } },
+                        { "bool": {
+                                "must_not": [
+                                    { "exists": { "field": "metatag.content-language" } }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ],
+        "must": [
+            {
+                "bool": {
+                    "must": [
+                        { "exists": { "field": "searchtitle" } },
+                        { "prefix": { "searchurl.raw": { "value": "<SITE_URL>" } } }
+                    ]
+                }
+            },
+            {
+                "bool": {
+                    "should": [
+                        { "match": { "content": { "operator": "and", "query": "<SEARCH_STRING>", "boost": 2.0 } } },
+                        { "match": { "searchtitle": { "query": "<SEARCH_STRING>", "boost": 2.0 } } },
+                        { "match": { "searchurl": { "query": "<SEARCH_STRING>", "boost": 3.0 } } },
+                        { "match_phrase": { "content": { "query": "<SEARCH_STRING>", "boost": 3.0 } } },
+                        {
+                            "bool": {
+                                "should": [
+                                    { "match": { "metatag.description": { "query": "<SEARCH_STRING>", "boost": 0.01 } } }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ],
+        "should": [
+            {
+                "term": { "type": { "value": "text/html", "boost": 2.0 } }
+            }
+        ]
+    }
+}
+```
+
+# Spanish DOC site search
+
+```
+{
+    "bool": {
+        "filter": [
+            { "term": { "metatag.content-language": { "value": "es" } } }
+        ],
+        "must": [
+            {
+                "bool": {
+                    "must": [
+                        { "exists": { "field": "searchtitle" } },
+                        { "prefix": { "searchurl.raw": { "value": "<SITE_URL>" } } }
+                    ]
+                }
+            },
+            {
+                "bool": {
+                    "should": [
+                        { "match": { "content.es": { "operator": "and", "query": "<SEARCH_STRING>", "boost": 1.0 } } },
+                        { "match": { "searchtitle.es": { "query": "<SEARCH_STRING>", "boost": 1.0 } } },
+                        { "match": { "searchurl.es": { "query": "<SEARCH_STRING>", "boost": 1.0 } } },
+                        { "match_phrase": { "content.es": { "query": "<SEARCH_STRING>", "boost": 1.0 } } },
+                        {
+                            "bool": {
+                                "should": [
+                                    { "match": { "metatag.description.es": { "query": "<SEARCH_STRING>", "boost": 0.01 } } }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ],
+        "should": [
+            { "term": { "type": { "value": "text/html", "boost": 1.0 } } }
+        ]
+    }
+}
+```
