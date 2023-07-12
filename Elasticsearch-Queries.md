@@ -1,3 +1,7 @@
+- `<SEARCH_STRING>` is the string being searched for (all queries).
+- `<SITE_URL>` is the url (e.g. `physics.cancer.gov` or `www-test-acsf.cancer.gov/rare-brain-spine-tumor/espanol`) the search is constrained to (DOC queries only).
+
+
 # English CGov Search
 
 ```
