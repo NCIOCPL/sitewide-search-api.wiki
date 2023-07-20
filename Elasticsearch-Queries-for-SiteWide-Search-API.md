@@ -24,7 +24,7 @@
 The search query has four different bodies, depending on the language and collection (`cgov` vs. `doc`).
 
 - `<TERM>` is the term to searched for.
-- `<SITE_n>` is a site to which results should restricted.
+- `<SITE_n>` is a site for limiting the search results.
 
 ## CGOV collection, English
 
