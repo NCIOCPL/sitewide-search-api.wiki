@@ -24,7 +24,7 @@
 The search query has four different bodies, depending on the language and collection (`cgov` vs. `doc`).
 
 - `<TERM>` is the term to searched for.
-- `<SITE>` is the site to which results should limited.
+- `<SITE_n>` is a site to which results should restricted.
 
 ## CGOV collection, English
 
@@ -172,9 +172,13 @@ Implemented in [ESDocEnglishSitewideSearchQueryBuilder](https://github.com/NCIOC
             {
                 "bool": {
                     "must": [
-                        { "exists": { "field": "searchtitle" } },
-                        { "prefix": { "searchurl.raw": { "value": "<SITE>" } } }
-                    ]
+                        { "exists": { "field": "searchtitle" } }
+                    ],
+                    "should": [
+                        { "prefix": { "searchurl.raw": { "value": "<SITE_1>" } } },
+                        { "prefix": { "searchurl.raw": { "value": "<SITE_2>" } } }
+                    ],
+                    "minimum_should_match": 1
                 }
             },
             {
@@ -218,9 +222,13 @@ Implemented in [ESDocSpanishSitewideSearchQueryBuilder](https://github.com/NCIOC
             {
                 "bool": {
                     "must": [
-                        { "exists": { "field": "searchtitle" } },
-                        { "prefix": { "searchurl.raw": { "value": "<SITE>" } } }
-                    ]
+                        { "exists": { "field": "searchtitle" } }
+                    ],
+                    "should": [
+                        { "prefix": { "searchurl.raw": { "value": "<SITE_1>" } } },
+                        { "prefix": { "searchurl.raw": { "value": "<SITE_2>" } } }
+                    ],
+                    "minimum_should_match": 1
                 }
             },
             {
